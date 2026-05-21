@@ -6,9 +6,15 @@ import pandas as pd
 import streamlit as st
 import matplotlib.pyplot as plt
 import seaborn as sns
+import nltk
+nltk.download('punkt')
+import warnings
+warnings.filterwarnings("ignore")
 
 from sentence_transformers import SentenceTransformer
 from textblob import TextBlob
+
+
 
 
 # =====================================================
