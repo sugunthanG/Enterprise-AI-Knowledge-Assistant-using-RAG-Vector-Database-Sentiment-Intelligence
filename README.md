@@ -286,7 +286,7 @@ Enterprise_AI_Knowledge_Assistant/
 ## Clone Repository
 
 ```bash
-git clone <your-github-repository>
+git clone https://github.com/sugunthanG/Enterprise-AI-Knowledge-Assistant-using-RAG-Vector-Database-Sentiment-Intelligence.git
 ```
 
 ## Install Requirements
